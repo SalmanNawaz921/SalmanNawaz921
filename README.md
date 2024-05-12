@@ -7,7 +7,7 @@
 [![Gmail](https://img.shields.io/badge/-GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmannawaz008@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salman921/)
 [![Twitter](https://img.shields.io/badge/-salmanch921-000000?style=for-the-badge&logo=x&logoColor=white)](https://www.twitter.com/in/SalmanCh921)
-[![Instagram](https://img.shields.io/badge/-INSTAGRAM-red?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/chsalman921)
+[![Instagram](https://img.shields.io/badge/-INSTAGRAM-red?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salman.nawaz.rajput)
 
 ##### Languages I use
 
