@@ -1,7 +1,7 @@
 ### Hi, I'm Salman:
 
 - 🎓 Computer science undergrad at UET - Lahore
-- :speech_balloon: Ask me about c++, c# and frontend
+- :speech_balloon: Ask me about full stack, react and oop
 - :mailbox: You can reach me with the links below
 
 [![Gmail](https://img.shields.io/badge/-GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmannawaz008@gmail.com)
